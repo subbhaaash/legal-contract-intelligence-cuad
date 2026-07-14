@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/
+.cuad_cache/
+outputs/final_live_50_contract_checkpoints/
+outputs/final_live_50_contract_error_history/
+outputs/final_live_50_contract_last_error.json

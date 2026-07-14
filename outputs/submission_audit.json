@@ -1,0 +1,13 @@
+{
+  "status": "submission_ready",
+  "contract_count": 50,
+  "unique_contract_count": 50,
+  "summary_min_words": 105,
+  "summary_max_words": 145,
+  "llm_clause_rows": 14,
+  "fallback_clause_rows": 36,
+  "llm_summary_rows": 0,
+  "fallback_summary_rows": 50,
+  "network_requests_used": 0,
+  "paid_api_required": false
+}

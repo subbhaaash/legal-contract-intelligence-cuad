@@ -1,0 +1,9 @@
+google-genai==2.11.0
+sentence-transformers==2.7.0
+scikit-learn==1.4.2
+pandas==2.2.2
+python-dotenv==1.0.1
+tqdm==4.66.4
+tenacity==8.3.0
+pymupdf==1.24.1
+requests==2.32.3
