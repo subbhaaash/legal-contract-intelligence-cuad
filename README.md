@@ -1,4 +1,4 @@
-# Legal Contract Intelligence — CUAD(uptitude project)
+# Legal Contract Intelligence — CUAD(Uptitude AI Developer Intern Screening Assignment)
 
 A reproducible document-processing pipeline for a deterministic subset of 50 contracts from the Contract Understanding Atticus Dataset (CUAD). The project extracts three legally important clause categories and produces a concise 100–150 word summary for each contract.
 
